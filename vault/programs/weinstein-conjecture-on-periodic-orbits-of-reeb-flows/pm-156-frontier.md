@@ -33,6 +33,7 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 ### Unlocks
 
 - [[programs/weinstein-conjecture-on-periodic-orbits-of-reeb-flows/task_d9fc9929df4cf384|Lean: standard contact form on S^3 satisfies the predicates]]
+- [[programs/weinstein-conjecture-on-periodic-orbits-of-reeb-flows/dec_d5804d9a74dc|Decompose: Lean: standard contact form on S^3 satisfies the predicates]]
 - [[programs/weinstein-conjecture-on-periodic-orbits-of-reeb-flows/task_1a9384658bd4fc72|Reeb traps and plugs in dimension >= 5]]
 - [[programs/weinstein-conjecture-on-periodic-orbits-of-reeb-flows/task_7c27202ed7a850d6|Status table of higher-dimensional cases]]
 

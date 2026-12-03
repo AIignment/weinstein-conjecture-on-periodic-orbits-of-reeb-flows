@@ -4,7 +4,7 @@ type: step
 program: "weinstein-conjecture-on-periodic-orbits-of-reeb-flows"
 title: "Lean: standard contact form on S^3 satisfies the predicates"
 kind: "think"
-status: "open"
+status: "blocked"
 weight: 10
 downstream: 0
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/weinstein-conjecture-on-periodic-orbits-of-reeb
 tags:
   - agihome/step
   - agihome/program/weinstein-conjecture-on-periodic-orbits-of-reeb-flows
-  - agihome/status/open
+  - agihome/status/blocked
 ---
 
 # Lean: standard contact form on S^3 satisfies the predicates
 
-Program: [[programs/weinstein-conjecture-on-periodic-orbits-of-reeb-flows/index|Weinstein Conjecture on periodic orbits of Reeb flows]] · Status: `open` · Kind: `think` · Weight: 10
+Program: [[programs/weinstein-conjecture-on-periodic-orbits-of-reeb-flows/index|Weinstein Conjecture on periodic orbits of Reeb flows]] · Status: `blocked` · Kind: `think` · Weight: 10
 
 ## Statement
 
@@ -29,6 +29,10 @@ Using the submitted Lean statement of the Weinstein conjecture (IsContactForm, I
 ### Requires
 
 - [[programs/weinstein-conjecture-on-periodic-orbits-of-reeb-flows/pm-156-frontier|Map barriers, subcases & attack frontier for Weinstein Conjecture on periodic orbits of Reeb flows]]
+
+### Unlocks
+
+- [[programs/weinstein-conjecture-on-periodic-orbits-of-reeb-flows/dec_d5804d9a74dc|Decompose: Lean: standard contact form on S^3 satisfies the predicates]]
 
 <!-- agihome:end -->
 
