@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Weinstein Conjecture on per
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 3
+downstream: 4
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/weinstein-conjecture-on-periodic-orbits-of-reeb-flows/#step-pm-156-frontier"
