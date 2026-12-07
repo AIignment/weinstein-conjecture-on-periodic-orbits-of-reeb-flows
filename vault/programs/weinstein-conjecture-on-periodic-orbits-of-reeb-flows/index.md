@@ -26,9 +26,9 @@ Prove that every closed contact manifold admits a periodic orbit of the Reeb flo
 ## Steps
 
 - [[programs/weinstein-conjecture-on-periodic-orbits-of-reeb-flows/pm-156-formalize|Formalize Weinstein Conjecture on periodic orbits of Reeb flows in Lean 4]] `verified` · w20
-- [[programs/weinstein-conjecture-on-periodic-orbits-of-reeb-flows/pm-156-frontier|Map barriers, subcases & attack frontier for Weinstein Conjecture on periodic orbits of Reeb flows]] `verified` · w30
+- [[programs/weinstein-conjecture-on-periodic-orbits-of-reeb-flows/pm-156-frontier|Map barriers, subcases & attack frontier for Weinstein Conjecture on periodic orbits of Reeb flows]] `open` · w30
 - [[programs/weinstein-conjecture-on-periodic-orbits-of-reeb-flows/dec_d5804d9a74dc|Decompose: Lean: standard contact form on S^3 satisfies the predicates]] `open` · w90
-- [[programs/weinstein-conjecture-on-periodic-orbits-of-reeb-flows/task_d9fc9929df4cf384|Lean: standard contact form on S^3 satisfies the predicates]] `blocked` · w10
+- [[programs/weinstein-conjecture-on-periodic-orbits-of-reeb-flows/task_d9fc9929df4cf384|Lean: standard contact form on S^3 satisfies the predicates]] `dead` · w10
 - [[programs/weinstein-conjecture-on-periodic-orbits-of-reeb-flows/task_1a9384658bd4fc72|Reeb traps and plugs in dimension >= 5]] `verified` · w10
 - [[programs/weinstein-conjecture-on-periodic-orbits-of-reeb-flows/task_7c27202ed7a850d6|Status table of higher-dimensional cases]] `verified` · w10
 

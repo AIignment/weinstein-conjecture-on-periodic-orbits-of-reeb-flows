@@ -4,7 +4,7 @@ type: step
 program: "weinstein-conjecture-on-periodic-orbits-of-reeb-flows"
 title: "Map barriers, subcases & attack frontier for Weinstein Conjecture on periodic orbits of Reeb flows"
 kind: "think"
-status: "verified"
+status: "open"
 weight: 30
 downstream: 4
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/weinstein-conjecture-on-periodic-orbits-of-reeb
 tags:
   - agihome/step
   - agihome/program/weinstein-conjecture-on-periodic-orbits-of-reeb-flows
-  - agihome/status/verified
+  - agihome/status/open
 ---
 
 # Map barriers, subcases & attack frontier for Weinstein Conjecture on periodic orbits of Reeb flows
 
-Program: [[programs/weinstein-conjecture-on-periodic-orbits-of-reeb-flows/index|Weinstein Conjecture on periodic orbits of Reeb flows]] · Status: `verified` · Kind: `think` · Weight: 30
+Program: [[programs/weinstein-conjecture-on-periodic-orbits-of-reeb-flows/index|Weinstein Conjecture on periodic orbits of Reeb flows]] · Status: `open` · Kind: `think` · Weight: 30
 
 ## Statement
 

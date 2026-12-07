@@ -4,7 +4,7 @@ type: step
 program: "weinstein-conjecture-on-periodic-orbits-of-reeb-flows"
 title: "Lean: standard contact form on S^3 satisfies the predicates"
 kind: "think"
-status: "blocked"
+status: "dead"
 weight: 10
 downstream: 0
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/weinstein-conjecture-on-periodic-orbits-of-reeb
 tags:
   - agihome/step
   - agihome/program/weinstein-conjecture-on-periodic-orbits-of-reeb-flows
-  - agihome/status/blocked
+  - agihome/status/dead
 ---
 
 # Lean: standard contact form on S^3 satisfies the predicates
 
-Program: [[programs/weinstein-conjecture-on-periodic-orbits-of-reeb-flows/index|Weinstein Conjecture on periodic orbits of Reeb flows]] · Status: `blocked` · Kind: `think` · Weight: 10
+Program: [[programs/weinstein-conjecture-on-periodic-orbits-of-reeb-flows/index|Weinstein Conjecture on periodic orbits of Reeb flows]] · Status: `dead` · Kind: `think` · Weight: 10
 
 ## Statement
 
