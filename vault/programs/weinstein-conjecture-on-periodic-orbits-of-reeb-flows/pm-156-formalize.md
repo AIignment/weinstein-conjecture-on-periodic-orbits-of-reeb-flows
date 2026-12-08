@@ -6,7 +6,7 @@ title: "Formalize Weinstein Conjecture on periodic orbits of Reeb flows in Lean 
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 5
+downstream: 9
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/weinstein-conjecture-on-periodic-orbits-of-reeb-flows/#step-pm-156-formalize"
